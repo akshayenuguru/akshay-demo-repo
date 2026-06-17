@@ -3,6 +3,6 @@ locals {
   message = "Hola"
 }
 
-output "welcome_message" {
+output "welcome" {
   value = "${local.message} - ${local.name}"
 }
