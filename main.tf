@@ -2,68 +2,56 @@ terraform {
   required_version = ">= 1.0"
 }
 
-# -----------------------------
-# Input Variables
-# -----------------------------
+# Variables
 
 variable "Password" {
-  description = "Password"
-  type        = string
-  default     = ""
+  type    = string
+  default = ""
 }
 
-variable "Sample Curl Request" {
-  description = "Sample Curl Request"
-  type        = string
-  default     = ""
+variable "Sample_Curl_Request" {
+  type    = string
+  default = ""
 }
 
 variable "Token" {
-  description = "Token"
-  type        = string
-  default     = ""
+  type    = string
+  default = ""
 }
 
-variable "API Key" {
-  description = "API Key"
-  type        = string
-  default     = ""
+variable "API_Key" {
+  type    = string
+  default = ""
 }
 
 variable "password" {
-  description = "password"
-  type        = string
-  default     = ""
+  type    = string
+  default = ""
 }
 
 variable "sample_curl_request" {
-  description = "sample_curl_request"
-  type        = string
-  default     = ""
+  type    = string
+  default = ""
 }
 
 variable "token" {
-  description = "token"
-  type        = string
-  default     = ""
+  type    = string
+  default = ""
 }
 
 variable "api_key" {
-  description = "api_key"
-  type        = string
-  default     = ""
+  type    = string
+  default = ""
 }
 
-# -----------------------------
 # Outputs
-# -----------------------------
 
 output "Password" {
   value = var.Password
 }
 
 output "Sample_Curl_Request" {
-  value = var["Sample Curl Request"]
+  value = var.Sample_Curl_Request
 }
 
 output "Token" {
@@ -71,7 +59,7 @@ output "Token" {
 }
 
 output "API_Key" {
-  value = var["API Key"]
+  value = var.API_Key
 }
 
 output "password" {
